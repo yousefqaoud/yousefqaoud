@@ -2,10 +2,7 @@
 <img src="./banner.png" alt="Yousef Abu Qa'oud — Senior Full Stack Developer & Team Leader" width="100%" />
 Senior Full Stack Developer & Team Leader
 Laravel · PHP · Vue.js · Oracle · DevOps — Ramallah, Palestine
-[!LinkedIn](https://www.linkedin.com/in/yousef-qaoud-0707181a4)
-[!Email](mailto:yousef.qaood@gmail.com)
-!Experience
-!Team
+LinkedIn &nbsp;·&nbsp; Email &nbsp;·&nbsp; 10+ Years Experience &nbsp;·&nbsp; Team Lead — ~10 Developers
 </div>
 
 👨‍💻 About Me
