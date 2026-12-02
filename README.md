@@ -49,11 +49,6 @@ Docker, Nginx, Supervisor, GitHub Actions, AWS Lightsail
 ⚡ Full Stack Developer — Ithaca Clean Energy, Amman (2025) · secure Laravel applications, RBAC, performance optimization
 🌐 Web Developer — Kuplix Software Solutions, Jordan (2016–2019) · PHP/MySQL applications, custom WordPress, Magento & OpenCart e-commerce
 
-📊 GitHub Stats
-<div align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=yousefqaoud&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yousefqaoud&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165" />
-</div>
 
 <div align="center">
 Arabic: native · English: professional working proficiency
